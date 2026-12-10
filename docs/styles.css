@@ -55,6 +55,7 @@ dt { color: var(--green); font-weight: 700; }
 dd { margin: 0 0 1rem; }
 dd:last-child { margin-bottom: 0; }
 .materials { padding-top: 1.65rem; }
+.recordings { margin-top: 2rem; }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; }
 .talk-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin-bottom: 1rem; }
 .talk, .cards article { padding: 1.15rem; border: 1px solid var(--line); background: #fffefa; }
