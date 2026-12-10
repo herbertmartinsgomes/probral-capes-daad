@@ -51,6 +51,7 @@ h1 + p, h3 + p { margin-top: .65rem; }
 .section { padding-block: clamp(2.75rem, 6vw, 5rem); }
 .event { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem 3rem; background: #eaf0e1; border-top: 4px solid var(--green); padding: clamp(1.25rem, 5vw, 3rem); }
 .event-details { margin: 0; padding-inline-start: 1.5rem; border-inline-start: 1px solid #bdcabb; }
+.event-source { margin: .75rem 0 0; }
 dt { color: var(--green); font-weight: 700; }
 dd { margin: 0 0 1rem; }
 dd:last-child { margin-bottom: 0; }
