@@ -70,6 +70,9 @@ dd:last-child { margin-bottom: 0; }
 .note { color: var(--muted); font-size: .875rem; }
 .band { background: #f1f3eb; border-block: 1px solid var(--line); }
 .split { display: grid; grid-template-columns: 1fr 1.65fr; gap: .75rem 3rem; }
+.publication-list { min-width: 0; }
+.publication-list article + article { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.publication-list a { overflow-wrap: anywhere; }
 .contact { background: #19322e; color: white; }
 .contact a { color: #daf0b8; overflow-wrap: anywhere; }
 .contact-list { display: grid; gap: 1.5rem; }
