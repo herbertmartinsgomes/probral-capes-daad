@@ -44,15 +44,15 @@ h1 + p, h3 + p { margin-top: .65rem; }
 .primary { color: #172b29; background: #daf0b8; }
 .secondary { color: white; background: #19322e; border-color: #b3c1b8; }
 .partners { border-bottom: 1px solid var(--line); }
-.partners ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); list-style: none; padding: 0; }
+.partners ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); list-style: none; padding: 0; }
 .partners li { display: grid; grid-template-rows: auto 1fr; gap: .65rem; padding: 1rem .75rem; text-align: center; }
 .partner-university { grid-column: span 2; }
-.partner-ufrgs { grid-column: span 4; }
+.partner-ufrgs { grid-column: 1 / -1; border-bottom: 1px solid var(--line); }
 .partner-logos { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .65rem; }
 .partner-logos img {
   display: block;
-  width: min(100%, 6.75rem);
-  height: 2.4375rem;
+  width: min(100%, 13.5rem);
+  height: 4.875rem;
   object-fit: contain;
 }
 .section { padding-block: clamp(2.75rem, 6vw, 5rem); }
