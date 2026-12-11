@@ -44,14 +44,15 @@ h1 + p, h3 + p { margin-top: .65rem; }
 .primary { color: #172b29; background: #daf0b8; }
 .secondary { color: white; background: #19322e; border-color: #b3c1b8; }
 .partners { border-bottom: 1px solid var(--line); }
-.partners ul { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); list-style: none; padding: 0; }
+.partners ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); list-style: none; padding: 0; }
 .partners li { display: grid; grid-template-rows: auto 1fr; gap: .65rem; padding: 1rem .75rem; text-align: center; }
 .partner-university { grid-column: span 2; }
+.partner-ufrgs { grid-column: span 4; }
 .partner-logos { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .65rem; }
 .partner-logos img {
   display: block;
-  width: min(100%, 4.5rem);
-  height: 1.625rem;
+  width: min(100%, 6.75rem);
+  height: 2.4375rem;
   object-fit: contain;
 }
 .section { padding-block: clamp(2.75rem, 6vw, 5rem); }
@@ -96,6 +97,6 @@ dd:last-child { margin-bottom: 0; }
   .event, .split, .cards, .talk-list { grid-template-columns: 1fr; }
   .event-details { padding: 1rem 0 0; border-inline-start: 0; border-top: 1px solid #bdcabb; }
   .partners ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .partner-university { border-bottom: 1px solid var(--line); }
+  .partner-university { grid-column: 1 / -1; border-bottom: 1px solid var(--line); }
   .back { float: none; display: inline-block; margin: 0 0 .5rem; }
 }
