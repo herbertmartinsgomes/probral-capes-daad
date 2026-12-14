@@ -16,7 +16,7 @@ See [GitHub's publishing-source documentation](https://docs.github.com/en/pages/
 - Edit the relevant sections in `docs/index.html` and use `docs/styles.css` for layout and visual changes.
 - Under **Presentations and recordings**, add one article per confirmed talk. Use the approved talk title as a heading, list the speaker, and link each available file or recording. Keep a plain-text pending label for any missing format.
 - Put approved PDF and PPTX files in `docs/assets/workshop-2026/` and use relative links such as `assets/workshop-2026/talk-title.pdf`. For recordings, link to the official watch page. Verify viewing and downloads while signed out before publishing.
-- The four full-day workshop MP4s are download assets on the [workshop recordings release](https://github.com/herbertmartinsgomes/probral-capes-daad/releases/tag/workshop-2026-recordings). The presentation entries link to the corresponding date in the recording list.
+- The four full-day workshop recordings are unlisted YouTube videos. The presentation entries link to the corresponding date in the recording list.
 - Put approved institutional logos in `docs/assets/logos/` and update the corresponding group in the partner list. Keep institution names visible and use empty alt text when an adjacent label already identifies the logo.
 - Add project publications with full citations and verified DOI links. Add new mobility and workshop records with dates, locations, and an institutional source.
 - Preview changes on a narrow and a wide screen. Each commit to the configured source branch triggers a new Pages deployment.
